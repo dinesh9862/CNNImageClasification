@@ -1,0 +1,2 @@
+Experiment,Parameter,Epochs,Train Loss,Validation Loss,Validation Accuracy
+Baseline CNN,"2 layers, 3x3, Max Pooling",5,0.6054816549559209,0.8324776654002033,71.04
